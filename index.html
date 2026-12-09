@@ -14,6 +14,7 @@
             <nav>
                 <a href="#despre">Despre proiect</a>
                 <a href="#competente">Competențe CSS</a>
+                <a href="#galerie">Galerie / Proiecte</a>
                 <a href="#resurse">Resurse utile</a>
             </nav>
         </header>
@@ -23,8 +24,9 @@
                 <h2>1. Despre transformarea paginilor web</h2>
                 <p>Limbajul HTML definește structura logică și conținutul unei pagini web, însă fără reguli de prezentare, browserul afișează documentul într-un format standard, lipsit de ierarhie vizuală.</p>
                 <p>Prin aplicarea foilor de stil în cascadă (CSS), putem controla tipografia, paleta cromatică, spațierile dintre elemente și aspectul general al interfeței.</p>
-                <!-- Element recomandat pentru stilizare INLINE (Cerința 5) -->
-                <p class="evidentiat">Notă importantă: Separarea structurii (HTML) de prezentare (CSS) este o regulă fundamentală în dezvoltarea web modernă.</p>
+                <p class="evidentiat" style="border-left: 4px solid #2563eb; background-color: #eff6ff; padding: 12px;">
+                    <strong>Notă importantă:</strong> Separarea structurii (HTML) de prezentare (CSS) este o regulă fundamentală în dezvoltarea web modernă.
+                </p>
             </section>
 
             <section id="competente" class="sectiune">
@@ -38,49 +40,54 @@
                 </ul>
             </section>
 
-            <section id="resurse" class="sectiune">
-                <h2>3. Resurse și documentație</h2>
-                <p>Pentru verificarea proprietăților CSS și testarea compatibilității, consultați documentația oficială:</p>
-<!DOCTYPE html>
-<html lang="ro">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofoliu Digital - Dezvoltare Web</title>
-    <!-- Aici veți conecta foaia externă stil.css și veți adăuga foaia internă <style> -->
-</head>
-<body>
-    <div class="container">
-        <header>
-            <h1>Portofoliu Digital: Tehnologii Web</h1>
-            <p class="subtitlu">Proiect realizat în cadrul laboratorului de proiectare și dezvoltare web</p>
-            <nav>
-                <a href="#despre">Despre proiect</a>
-                <a href="#competente">Competențe CSS</a>
-                <a href="#resurse">Resurse utile</a>
-            </nav>
-        </header>
+            <!-- SECȚIUNEA CU CELE 3 POZE TRIMISE DE TINE -->
+            <section id="galerie" class="sectiune">
+                <h2>3. Galerie de Proiecte</h2>
+                <p>Concepte cheie aplicate în dezvoltarea web:</p>
+                
+                <div class="carduri-grid">
+                    <!-- Card 1: Diagrama HTML5 -->
+                    <div class="card">
+                        <img src="/imagini/html5.png" alt="Elemente semantice HTML5">
+                        <div class="card-continut">
+                            <h3>Structură HTML5</h3>
+                            <p>Organizarea paginii folosind elemente semantice moderne și accesibile.</p>
+                        </div>
+                    </div>
 
-        <main>
-            <section id="despre" class="sectiune">
-                <h2>1. Despre transformarea paginilor web</h2>
-                <p>Limbajul HTML definește structura logică și conținutul unei pagini web, însă fără reguli de prezentare, browserul afișează documentul într-un format standard, lipsit de ierarhie vizuală.</p>
-                <p>Prin aplicarea foilor de stil în cascadă (CSS), putem controla tipografia, paleta cromatică, spațierile dintre elemente și aspectul general al interfeței.</p>
-                <!-- Element recomandat pentru stilizare INLINE (Cerința 5) -->
-                <p class="evidentiat">Notă importantă: Separarea structurii (HTML) de prezentare (CSS) este o regulă fundamentală în dezvoltarea web modernă.</p>
+                    <!-- Card 2: CSS Grid -->
+                    <div class="card">
+                        <img src="/imagini/hostingcloudserver.png" alt="Layout modern cu CSS Grid">
+                        <div class="card-continut">
+                            <h3>Layout cu CSS Grid</h3>
+                            <p>Construirea de interfețe moderne și responsive care se adaptează pe orice ecran.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Hosting / Cloud Server -->
+                    <div class="card">
+                        <img src="/imagini/cssgrid.png" alt="Găzduire Web și Cloud Server">
+                        <div class="card-continut">
+                            <h3>Hosting și Publicare</h3>
+                            <p>Găzduirea fișierelor pe un server cloud pentru ca site-ul să fie accesibil online.</p>
+                        </div>
+                    </div>
+                </div>
             </section>
 
-            <section id="competente" class="sectiune">
-                <h2>2. Proprietăți esențiale exersate</h2>
-                <p>În cadrul acestei lucrări de laborator aplicăm următoarele categorii de proprietăți:</p>
+            <section id="resurse" class="sectiune">
+                <h2>4. Resurse și documentație</h2>
+                <p>Pentru verificarea proprietăților CSS și testarea compatibilității, consultați documentația oficială:</p>
                 <ul>
-                    <li>Formatarea fontului și a textului (font-family, font-size, color, line-height);</li>
-                    <li>Configurarea fundalurilor (background-color);</li>
-                    <li>Modelul cutiei — Box Model (margin, padding, border, border-radius);</li>
-                    <li>Stilizarea stărilor interactive pentru legături (a, a:hover).</li>
+                    <li><a href="https://mozilla.org" target="_blank">MDN Web Docs - Documentație CSS</a></li>
+                    <li><a href="https://w3schools.com" target="_blank">W3Schools - Tutoriale CSS</a></li>
                 </ul>
             </section>
+        </main>
 
-            <section id="resurse" class="sectiune">
-                <h2>3. Resurse și documentație</h2>
-                <p>Pentru verificarea proprietăților CSS și testarea compatibilității, consultați documentația oficială:</p>
+        <footer>
+            <p>&copy; 2026 Portofoliu Digital - Laborator Dezvoltare Web</p>
+        </footer>
+    </div>
+</body>
+</html>
